@@ -1,0 +1,16 @@
+ [
+  ["RG_Type", "1", "Electric", "single"],
+  ["RG_EType", "1", "Electric Coils", "single"],
+  ["RG_Year", "2026", "2026", "single"],
+  ["RG_Brand", "101", "Amana", "single"],
+  ["RG_Use", "1", "1 days", "open"],
+  ["RG_Features", "_1", "Double-oven", "multi"],
+  ["RG_Burners", "1", "Four", "single"],
+  ["RG_WrntyAll","1","I currently have an extended warranty or service plan that covers only this range","single"],
+  ["RG_Recommend", "1", "Extremely likely", "single"],
+  ["RG_ProbEver", "0", "No", "single"],
+  ["RG_Problems","_22","Control panel display didn't work or was faulty","multi"],
+  ["RG_Cost","99","Don't recall","single"]
+]
+
+  

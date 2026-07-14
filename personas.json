@@ -1,0 +1,19 @@
+[
+  {
+    "persona_id": "P001",
+    "answers": {
+      "RG_Type": "1",
+      "RG_EType": "1",
+      "RG_Year": "2026"
+    }
+  },
+  {
+    "persona_id": "P002",
+    "answers": {
+      "RG_Type": "1",
+      "RG_EType": "1",
+      "RG_Induct": "1",
+      "RG_Year": "2026"
+    }
+  }
+]
